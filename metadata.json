@@ -1,0 +1,6 @@
+{
+  "name": "Reinos de Píxel",
+  "description": "RPG de acción isométrico en pixel art con 4 mapas, 12 clases, árbol de 30 habilidades por clase, yunque de mejora y catálogo de 1.000 objetos.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
